@@ -1,0 +1,5 @@
+-- Rôle de modérateur (déjà installé sur la base de production) : table public.moderators, fonction is_moderator(),
+-- politiques des cartes / photos / stockage et photo_stats() qui l'utilisent, et journal public.moderation_log.
+-- Ajouter un modérateur : insert into public.moderators (email) values ('prenom.modo@csguessr.fr');  (compte créé dans Authentication > Users)
+-- Retirer un modérateur : delete from public.moderators where email = '...';
+-- Consulter le journal : select * from public.moderation_log order by at desc;
